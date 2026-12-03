@@ -1,0 +1,21 @@
+student_id,name,programme,percentage,job_role,minimum_percentage,academic_status,matched_skills,missing_skills,skill_match_score
+S101,Rahul,MCA,78,Python Developer,70,Academic criteria met,"python, sql, git",flask,75.0
+S101,Rahul,MCA,78,Web Developer,75,Academic criteria met,html,"css, javascript",33.33
+S101,Rahul,MCA,78,Data Analyst,80,Minimum percentage not met,"python, sql",excel,66.67
+S101,Rahul,MCA,78,Java Developer,75,Academic criteria met,"sql, git",java,66.67
+S102,Priya,MCA,85,Python Developer,70,Academic criteria met,"sql, git","python, flask",50.0
+S102,Priya,MCA,85,Web Developer,75,Academic criteria met,javascript,"html, css",33.33
+S102,Priya,MCA,85,Data Analyst,80,Academic criteria met,sql,"python, excel",33.33
+S102,Priya,MCA,85,Java Developer,75,Academic criteria met,"java, sql, git",,100.0
+S103,Aman,MCA,65,Python Developer,70,Minimum percentage not met,python,"sql, flask, git",25.0
+S103,Aman,MCA,65,Web Developer,75,Minimum percentage not met,"html, css",javascript,66.67
+S103,Aman,MCA,65,Data Analyst,80,Minimum percentage not met,python,"sql, excel",33.33
+S103,Aman,MCA,65,Java Developer,75,Minimum percentage not met,,"java, sql, git",0.0
+S104,Neha,MCA,90,Python Developer,70,Academic criteria met,"python, sql, flask, git",,100.0
+S104,Neha,MCA,90,Web Developer,75,Academic criteria met,,"html, css, javascript",0.0
+S104,Neha,MCA,90,Data Analyst,80,Academic criteria met,"python, sql",excel,66.67
+S104,Neha,MCA,90,Java Developer,75,Academic criteria met,"sql, git",java,66.67
+S105,Anjali,MCA,72,Python Developer,70,Academic criteria met,"python, sql","flask, git",50.0
+S105,Anjali,MCA,72,Web Developer,75,Minimum percentage not met,,"html, css, javascript",0.0
+S105,Anjali,MCA,72,Data Analyst,80,Minimum percentage not met,"python, sql, excel",,100.0
+S105,Anjali,MCA,72,Java Developer,75,Minimum percentage not met,sql,"java, git",33.33
