@@ -1,0 +1,6 @@
+student_id,name,programme,percentage,skills
+S101,Rahul,MCA,78,Python;SQL;HTML;Git
+S102,Priya,MCA,85,Java;SQL;JavaScript;Git
+S103,Aman,MCA,65,Python;HTML;CSS
+S104,Neha,MCA,90,Python;SQL;Flask;Git
+S105,Anjali,MCA,72,Python;SQL;Excel

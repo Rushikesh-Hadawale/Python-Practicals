@@ -1,0 +1,5 @@
+job_id,job_role,min_percentage,required_skills
+J101,Python Developer,70,Python;SQL;Flask;Git
+J102,Web Developer,75,HTML;CSS;JavaScript
+J103,Data Analyst,80,Python;SQL;Excel
+J104,Java Developer,75,Java;SQL;Git
